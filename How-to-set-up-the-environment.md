@@ -10,5 +10,3 @@
 # IntelliJ IDEA
 * Download and install the latest stable version of IntelliJ
 * Open the repository using "**_git_**" as source: this will let you manage the repository through the IntelliJ plugins
-## Configuring a project
-* Add the **_java SDK_** and **_scala SDK_** to your "**_External Libraries_**": this will let you use java and scala compilers in your project (otherwise you cannot create scala and java classes)
